@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+
+:root {
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Roboto', sans-serif;     
+}
+
+
+
+body {
+    font-family: var(--font-body); 
+    background-color: #000; 
+    color: #f8f9fa; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading); 
+    text-transform: uppercase;       
+    font-weight: 700;                
+}
+
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 1.8rem; 
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-left: 0.5rem; 
+}
+
+
+.hero-section {
+  
+    height: 70vh; 
+    
+  
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url('https://via.placeholder.com/1920x1080.png?text=IMAGEM+DE+FUNDO+DO+HERO') no-repeat center center;
+    
+    background-size: cover;
+    
+
+    background-attachment: fixed; 
+}
+
+
+.hero-text h1 {
+    font-size: 4rem; 
+   
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    font-family: var(--font-heading);
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+
+#services h3 {
+    color: #fff; 
+}
+#services p {
+    color: #ccc; 
+}
+
+
+
+.map-iframe {
+    width: 100%; 
+    height: 450px; 
+    border: 0; 
+    
+  
+    filter: grayscale(100%) invert(90%);
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem; 
+}
+
+.contact-info strong {
+    color: #ccc; 
+}
+
+
+
+.footer-links a {
+  
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #fff !important; 
+    text-decoration: underline; 
+}
+
+.copyright-text p {
+    font-size: 0.9rem;
+    color: #aaa; 
+}
+
+
+
+.map-iframe {
+    width: 100%; 
+    height: 450px; 
+    border: 0; 
+    
+    /* Filtro CSS para deixar o mapa em preto e branco, combinando com o tema */
+    filter: grayscale(100%) invert(90%);
+}
+
+
